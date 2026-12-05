@@ -2,7 +2,7 @@
 
 | **Name:** |U Mohammed Kabeer Sheriff| **Reg. No.:** | 26018980|
 |---|---|---|---|
-| **Date:** |28/11/2026 | **Batch / Section:** |26ODJ108 |
+| **Date:** |28/11/2026 | **Batch / Section:** |26ODJ102 |
 
 ---
 
